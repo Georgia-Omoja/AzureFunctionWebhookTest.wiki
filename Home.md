@@ -1,6 +1,6 @@
 # **Setting Up Webhooks for Azure Functions: A Beginner’s Guide**
 ## **Introduction**
-Welcome to our Azure Functions wiki! In this guide, we’ll explore how to set up webhooks for your Azure Functions. Webhooks allow you to automate actions when specific events occur, like updates to your GitHub wiki. Let’s dive in!
+Welcome to our Azure Functions wiki! In this guide, we’ll explore how to set up webhooks for your Azure Functions. Webhooks allow you to automate actions when specific events occur, like updates to your GitHub wiki. Let's dive in!
 
 ## Prerequisites
 Before we begin, make sure you have the following:
